@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pantun Cinta Bucin</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.55),
+                rgba(0, 0, 0, 0.55)
+            ),
+            url("https://images.unsplash.com/photo-1529333166437-7750a6dd5a70");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            color: #fff;
+            width: 420px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+        }
+
+        .card h1 {
+            margin-bottom: 20px;
+            font-size: 32px;
+            color: #ffb6c1;
+        }
+
+        .pantun {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .heart {
+            font-size: 40px;
+            color: #ff4d6d;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .music-btn {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ff4d6d, #ff8fab);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .music-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(255, 77, 109, 0.6);
+        }
+
+        .footer {
+            font-size: 14px;
+            color: #f8f8f8;
+            opacity: 0.8;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Musik Romantis -->
+    <audio id="music" loop>
+        <source src="romantic_piano.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung audio.
+    </audio>
+
+    <div class="card">
+        <h1>Pantun Cinta 💕</h1>
+
+        <div class="pantun">
+            Pergi ke taman memetik melati,<br>
+            Tak lupa membawa sekuntum mawar.<br>
+            Sejak pertama mengenal dirimu di hati,<br>
+            Hidupku penuh rindu, senyum tak pernah pudar.
+        </div>
+
+        <div class="pantun">
+            Langit senja berwarna jingga,<br>
+            Burung pulang menuju sarang.<br>
+            Aku mungkin tak sempurna,<br>
+            Tapi cintaku padamu tak pernah berkurang.
+        </div>
+
+        <div class="heart">❤️</div>
+
+        <button class="music-btn" onclick="playMusic()">🎵 Putar Musik</button>
+
+        <div class="footer">
+            Dibuat dengan cinta & rasa bucin
+        </div>
+    </div>
+
+    <script>
+        const music = document.getElementById("music");
+
+        function playMusic() {
+            if (music.paused) {
+                music.play();
+            } else {
+                music.pause();
+            }
+        }
+    </script>
+
+</body>
+</html>
